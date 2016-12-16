@@ -96,7 +96,7 @@ Open the _Class\_Register.xml_ with your favorite editor and edit the class regi
  `
 ## Give feedback:
 Once you completed the marking you can create individual feedback to hand in to each student. This is facilitated by a _Makefile_. 
-Typing `make tex` in the directory with _Class\_Register.xml_ creates tex files
+Typing `make tex` in the directory with _Class\_Register.xml_ creates tex files (you need to have in that directory a link to or copy of the Makefile, the vars.mk and the mark2texfiles.xslt)   
 >
  $ make tex  
 saxonb-xslt -ext:on  -s:Class_Register.xml -xsl:mark2texfiles.xslt 	
