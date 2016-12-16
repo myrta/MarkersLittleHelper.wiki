@@ -1,3 +1,4 @@
+## Prepare:
 ### create list of students
 
 The first step is to create a comma separated values file which contains the list of students in the class together with the student ID and email. The default name for the file is _students\_list.csv_ and the format is "Name, Surname, ID, email":
@@ -24,4 +25,9 @@ derivative correctly defined, 2
 basic derivatives, 1  
 chain rule correctly applied, 1  
 product rule correctly applied, 1  
- 
+
+## Mark:
+
+### create the class register
+The class register is created by
+`python2.7 PATH_TO_MLH/makeclassregister.py`
