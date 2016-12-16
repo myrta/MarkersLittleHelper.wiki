@@ -16,5 +16,12 @@ Then you need to create a comma separated values file which contains information
 > $ less examples/students_list.csv   
 Department of Maths --- University of Mouseton, MATH001, Freshmice Maths, Professor Ludwig Von Drake, LvDrake@umouseton.mou, Test on derivatives 
 
+### create marker scheme
+Finally you need to provide the marking scheme according to which you are going to mark the assignment. The default name for the file is _marking\_scheme.csv_ and the format is "Task description, available marks for the task":
 
+> $ less examples/module_description.csv     
+derivative correctly defined, 2  
+basic derivatives, 1  
+chain rule correctly applied, 1  
+product rule correctly applied, 1  
  
