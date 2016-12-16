@@ -1,3 +1,4 @@
+Files in this example are contained in the example directory. It is assumed that all needed software is installed and that MHL has been correctly setup.  
 ## Prepare:
 ### create list of students
 
@@ -93,7 +94,7 @@ Open the _Class\_Register.xml_ with your favorite editor and edit the class regi
     <COMMENT>Extraterrestrial!</COMMENT>  
  </STUDENT>  
  `
-## Feedback
+## Give feedback:
 Once you completed the marking you can create individual feedback to hand in to each student. This is facilitated by a _Makefile_. 
 Typing `make tex` in the directory with _Class\_Register.xml_ creates tex files
 >
@@ -105,5 +106,4 @@ saxonb-xslt -ext:on  -s:Class_Register.xml -xsl:mark2texfiles.xslt
   00004_Mouse-feedback.tex  
   00005_Blot-feedback.tex  
 
-Then `make pdf` creates pdf files by compiling with the latex specified in the vars.mk
-
+Then `make pdf` creates pdf files by compiling with the latex specified in the vars.mk. The file names contain the student ID and student surname.
