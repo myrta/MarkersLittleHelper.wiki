@@ -99,11 +99,11 @@ Typing `make tex` in the directory with _Class\_Register.xml_ creates tex files
 >
  $ make tex  
 saxonb-xslt -ext:on  -s:Class_Register.xml -xsl:mark2texfiles.xslt 	
-
   00001_Beeva-feedback.tex  
   00002_Cow-feedback.tex   
   00003_Mouse-feedback.tex  
   00004_Mouse-feedback.tex  
   00005_Blot-feedback.tex  
 
+Then `make pdf` creates pdf files by compiling with the latex specified in the vars.mk
 
